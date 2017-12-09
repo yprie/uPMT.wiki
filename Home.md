@@ -1,18 +1,18 @@
 These are the first elements of a user manual for uPMT 0.1.
 
-# Downloading 
+## Downloading 
 
 Download the zip file from the "Project" tab. Extract the content of the zip to a Folder.
 
-# Launching 
+## Launching 
 
 Click on the .jar file, it should launch the uPMT.
 
-# Using uPMT
+## Using uPMT
 
 At launch, choose either an existing example or a New project.
 
-## Description of an experience
+### What is a description of an experience?
 
 A description if composed of a hierarchical sequence of "moments" (center panel). Moment are organized horizontally (meaning that a moment occurs after another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
 
@@ -22,7 +22,7 @@ Information on a moment is available in the inspector on the right.
 
 The hierarchy of descriptors is available on the right.
 
-## Describe the experience from a transcription
+### How to describe an experience described in a transcription?
 
 * first create a new interview by giving some metadata and a .txt file containing a transcription of an interview.
 
@@ -38,6 +38,6 @@ The hierarchy of descriptors is available on the right.
 
 * to change the color of a moment: select the moment and use the inspector on the right.
 
-## To design a schema adapted to your description needs
+### How to create a schema adapted to your description needs?
 
 Add or modify Folders, Classes, and attribute in the left pane.
