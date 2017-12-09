@@ -1,11 +1,43 @@
 These are the first elements of a user manual for uPMT 0.1.
 
-First create a new interview by giving some metadata and a .txt file containing a transcription of an interview.
+# Downloading 
 
-A description if composed of a hierarchical sequence of "moments". Drag and drop the moment in the upper pane to the central pane. Drag and dropping after a moment M1 creates a moment M2 that follows it. Drag and dropping inside a moment M1 creates a moment M1.1 that is contained in it.
+Download the zip file from the "Project" tab. Extract the content of the zip to a Folder.
 
-A moment can be described by classes taken from de schema (left pane). Drag and drop a class into a moment, and give values to its attributes if needed. 
+# Launching 
 
-The right inspector allows you to change the colour of the selected moment, as well as relate it to an excerpt of the text. When a moment is related to an excerpt, you can see a text icon on it, and hover on it to see the excerpt.  
+Click on the .jar file, it should launch the uPMT.
 
-You can create and modify the schema Folders, Classes, and attribute in the left pane.
+# Using uPMT
+
+At launch, choose either an existing example or a New project.
+
+## Description of an experience
+
+A description if composed of a hierarchical sequence of "moments" (center panel). Moment are organized horizontally (meaning that a moment occurs after another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
+
+A moment is described by classes taken from de schema (left pane). Each class has 
+
+Information on a moment is available in the inspector on the right.
+
+The hierarchy of descriptors is available on the right.
+
+## Describe the experience from a transcription
+
+* first create a new interview by giving some metadata and a .txt file containing a transcription of an interview.
+
+* to create a first moment: drag and drop the moment in the upper pane to the central pane. 
+
+* to add a moment after another: drag and drop the moment in the upper pane after an existing moment.
+
+* to add a sub-moment to another: drag and drop the moment in the upper pane **inside** an existing moment
+
+* to describe a moment: drag and drop a class from the left pane into it, and give values to its properties if needed. 
+
+* to add a descripteme (transcription excerpt) to a moment: use the "Define excerpt" button, select the excerpt, and validate. You can now see a text icon on the moment, and hover on it to see the excerpt.  
+
+* to change the color of a moment: select the moment and use the inspector on the right.
+
+## To design a schema adapted to your description needs
+
+Add or modify Folders, Classes, and attribute in the left pane.
