@@ -17,11 +17,10 @@ More information in the [Eclipse official website](http://www.eclipse.org/home/i
 * Install by following the instructions.
 
 ### 2. Download Java FX
-> JavaFX is a software platform for creating and delivering desktop applications, as well as rich internet applications (RIAs) that can run across a wide variety of devices. JavaFX is intended to replace Swing as the standard GUI library for Java SE, but both will be included for the foreseeable future.
+> JavaFX is a software platform for creating and delivering desktop applications, as well as rich internet applications (RIAs) that can run across a wide variety of devices. JavaFX is intended to replace Swing as the standard GUI library for Java SE, but both will be included for the foreseeable future. [...] JavaFX 2.0 and later is implemented as a "native" Java library, and applications using JavaFX are written in "native" Java code. JavaFX Script has been scrapped by Oracle, but development is being continued in the Visage project.
 
-More information in the .
-
-* Follow the tutorial to install Java FX in Eclipse
+* Follow the [tutorial](https://www.eclipse.org/efxclipse/install.html) to install Java FX in Eclipse.
+* You can learn Java FX thanks to this tutorial : [In french](http://code.makery.ch/library/javafx-8-tutorial/fr/) - [In english](https://docs.oracle.com/javafx/2/get_started/jfxpub-get_started.htm).
 
 ### 3. Download Git Bash
 text here
