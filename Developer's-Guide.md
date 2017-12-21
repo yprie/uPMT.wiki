@@ -33,10 +33,3 @@ More information in the [Git official website](https://git-scm.com/).
 * Download Git [here](https://git-scm.com/downloads).
 * Install by following the instructions.
 * Git documentation [here](https://git-scm.com/doc).
-
-
-
-***
-test
-***
- test test
