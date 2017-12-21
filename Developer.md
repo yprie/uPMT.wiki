@@ -21,6 +21,7 @@ More information in the [Eclipse official website](http://www.eclipse.org/home/i
 
 * Follow the [tutorial](https://www.eclipse.org/efxclipse/install.html) to install Java FX in Eclipse.
 * You can learn Java FX thanks to this tutorial : [In french](http://code.makery.ch/library/javafx-8-tutorial/fr/) - [In english](https://docs.oracle.com/javafx/2/get_started/jfxpub-get_started.htm).
+** How to use Scene Builder in Eclipse: [here](https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-eclipse.htm).
 
 ### 3. Download Git Bash
 text here
