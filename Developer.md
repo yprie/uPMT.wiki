@@ -21,7 +21,15 @@ More information in the [Eclipse official website](http://www.eclipse.org/home/i
 
 * Follow the [tutorial](https://www.eclipse.org/efxclipse/install.html) to install Java FX in Eclipse.
 * You can learn Java FX thanks to this tutorial : [In french](http://code.makery.ch/library/javafx-8-tutorial/fr/) - [In english](https://docs.oracle.com/javafx/2/get_started/jfxpub-get_started.htm).
-** How to use Scene Builder in Eclipse: [here](https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-eclipse.htm).
+* How to use Scene Builder in Eclipse: [here](https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-eclipse.htm).
 
 ### 3. Download Git Bash
-text here
+_We recommand to use Git Bash instead of git in Eclipse. But if you really want to use git in eclipse, this step is useless._
+> Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+Git is easy to learn and has a tiny footprint with lightning fast performance. It outclasses SCM tools like Subversion, CVS, Perforce, and ClearCase with features like cheap local branching, convenient staging areas, and multiple workflows. - Source Official website
+
+More information in the [Git official website](https://git-scm.com/).
+
+* Download Git [here](https://git-scm.com/downloads).
+* Install by following the instructions.
+* Git documentation [here](https://git-scm.com/doc).
