@@ -9,10 +9,17 @@ uPMT is an open-source project and we need developers to help us. You can help b
 ## Getting Started
 
 ### 1. Download Eclipse
-text here
+> Eclipse IDE is an integrated development environment (IDE) used in computer programming, and is the most widely used Java IDE.[6] It contains a base workspace and an extensible plug-in system for customizing the environment.< - Source Wikipedia
+More information in the [Eclipse official website](http://www.eclipse.org/home/index.php).
+
+* Download Eclipse Oxygen [here](http://www.eclipse.org/downloads/).
+* Install by following the instructions.
 
 ### 2. Download Java FX
-text here
+> JavaFX is a software platform for creating and delivering desktop applications, as well as rich internet applications (RIAs) that can run across a wide variety of devices. JavaFX is intended to replace Swing as the standard GUI library for Java SE, but both will be included for the foreseeable future. <
+More information in the .
+
+* Follow the tutorial to install Java FX in Eclipse
 
 ### 3. Download Git Bash
 text here
