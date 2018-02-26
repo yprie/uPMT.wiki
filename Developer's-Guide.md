@@ -33,3 +33,13 @@ More information in the [Git official website](https://git-scm.com/).
 * Download Git [here](https://git-scm.com/downloads).
 * Install by following the instructions.
 * Git documentation [here](https://git-scm.com/doc).
+
+### 4. Download Gson
+> Gson is a Java library (by Google) that can be used to convert Java Objects into their JSON representation. It can also be used to convert a JSON string to an equivalent Java object. Gson can work with arbitrary Java objects including pre-existing objects that you do not have source-code of.
+
+* Download Gson 2.8.2 jar [here](http://repo1.maven.org/maven2/com/google/code/gson/gson/2.8.2/gson-2.8.2.jar).
+* Create "Gson" folder like "C:\Program Files\Java\Gson" and put the jar in it to be sure he is safe.
+* In the project properties, edit the path of Gson library if needed to give the path of your jar file.
+* How to use Gson in Eclipse: [here](http://www.vogella.com/tutorials/JavaLibrary-Gson/article.html).
+* Git for doc or source code: [here](https://github.com/google/gson).
+
