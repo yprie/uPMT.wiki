@@ -40,3 +40,5 @@ A moment is further described by categories taken from the schema (left pane). D
 ### How to create a schema adapted to your description needs?
 
 Add or modify Folders, Categories, and Properties in the left pane.
+
+All the descriptions in a project will use the same schema, allowing for comparison between them. 
