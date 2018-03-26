@@ -15,7 +15,7 @@ At launch, choose either an existing example or a New project.
 ### What is a description of an experience?
 
 A description if composed of a hierarchical sequence of "moments" (center panel). Moments are organized horizontally (meaning that a moment occurs after another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
-A moment is further described by categories taken from de schema (left pane). Descriptemes are used to justify both the moments and their properties values. 
+A moment is further described by categories taken from the schema (left pane). Descriptemes are used to justify both the moments and their properties values. 
 
 ### How to describe an experience described in a transcription?
 
