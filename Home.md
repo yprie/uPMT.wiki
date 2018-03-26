@@ -27,7 +27,7 @@ A moment is further described by categories taken from the schema (left pane). D
 
 * to add a sub-moment to another: drag and drop the moment in the upper pane **inside** an existing moment
 
-* to move a moment, grab it by the upper part and launch where indicated. All its sub-moments will be moved accordingly. 
+* to move a moment, grab it by the upper part and drop where indicated. All its sub-moments will be moved accordingly. 
 
 * to describe a moment: drag and drop a category from the left pane into it, and give values to its properties if needed. 
 
