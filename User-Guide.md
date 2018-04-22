@@ -1,4 +1,6 @@
-These are the first elements of a user manual for uPMT 0.2.
+Welcome and thank you for using uPMT !
+	uPMT (Micro-Penomenology Modelling Tool) is a software made to help researchers and psychologists to modelize and analyse their explicitation interviews.
+
 
 ## Downloading 
 
@@ -22,11 +24,11 @@ A moment is further described by categories taken from the schema (left pane), i
 
 * first create a new interview by giving some metadata and a .txt file containing a transcription of an interview.
 
-* to create a first moment: drag and drop the moment in the upper pane to the central pane. You can also select an excerpt from the transcription in the right pane, and drag and drop it in the middle pane: a moment will be created with this descripteme.
+* to create a first moment : drag and drop the moment in the upper pane to the central pane. You can also select an excerpt from the transcription in the right pane, and drag and drop it in the middle pane: a moment will be created with this descripteme.
 
-* to add a moment after or before another: drag and drop the moment in the upper pane at the right (resp. at the left of) of an existing moment.
+* to add a moment after or before another : drag and drop the moment in the upper pane at the right (resp. at the left of) of an existing moment.
 
-* to add a sub-moment to another: drag and drop the moment in the upper pane **inside** an existing moment
+* to add a sub-moment to another : drag and drop the moment in the upper pane **inside** an existing moment
 
 * to move a moment, grab it by the upper part and drop where indicated. All its sub-moments will be moved accordingly. 
 
@@ -34,16 +36,19 @@ A moment is further described by categories taken from the schema (left pane), i
 
 * to add a descripteme (transcription excerpt) to a moment: click on the quotation mark icon on the upper left of the moment, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt.  
 
-* to add a descripteme (transcription excerpt) to a property: click on the quotation mark icon on the left of the property, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt.
+* to add a descripteme (transcription excerpt) to a property : click on the quotation mark icon on the left of the property, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt.
 
-* to change the color of a moment: use the menu on the upper right of the moment.
+* to change the color of a moment : use the menu (...) on the upper right of the moment.
 
-* to undo/redo any action : type Z/Y or select one of the options of the "Edit" menu
+* to undo/redo any action : type Z/Y or select one of the options of the "Edit" menu.
 
-* to 
+* to analyse element occurrence frequency : select the "Tools" menu and select one of the stats option.
+
+* to save the project : use S of select "Save the project" option in the "File" menu.
 
 ### How to create a schema adapted to your description needs?
 
 Add or modify Folders, Categories, and Properties in the left pane.
+You can color any category you want.
 
 All the interviews (e.g. descriptions) in a project will use the same schema, allowing for comparison between them. 
