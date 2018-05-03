@@ -9,5 +9,8 @@ Here is the guide for installation of µPMT.
 
 **Troubleshouting:** 
 
-* If the application doesn't launch, then make sure Java and uPMT are up to date.
-* If clicking the .jar file does not launch upmt, try opening it by right clicking on the file.
+* If the application doesn't launch
+** make sure Java and uPMT are up to date.
+** try opening the .jar file by right clicking on it.
+
+Question? Send a mail to yannick.prie@univ-nantes.fr and mehdi.haddad@etu.univ-nantes.fr
