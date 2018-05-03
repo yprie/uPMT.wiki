@@ -30,6 +30,8 @@ A moment is further described by categories taken from the schema (left pane), i
 
 * to further describe a moment: drag and drop a category from the left pane into it, and give values to its properties if needed. 
 
+* to delete a category within a moment, simply select it and press Suppr key.
+
 * to add a descripteme (transcription excerpt) to a moment: click on the quotation mark icon on the upper left of the moment, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt.  
 
 * to add a descripteme (transcription excerpt) to a property: click on the quotation mark icon on the left of the property, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt.
