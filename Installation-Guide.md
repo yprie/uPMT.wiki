@@ -15,7 +15,7 @@ If the application doesn't launch
 * try opening the .jar file by right clicking on it.
 
 If Java is not up to date, on Windows (from Katrin Heimann)
-* Go to the JRE download page from https://www.oracle.com/technetwork/java/javase/downloads/in Qdex.html
+* Go to the JRE download page from https://www.oracle.com/technetwork/java/javase/downloads/index.html
 * Go to your System Preferences -> Java -> Java -> View... -> System and copy the Path field
 * Suppress "/bin/java" at the end of it
 * Run the command "export JAVA_HOME=the.path" in the terminal
