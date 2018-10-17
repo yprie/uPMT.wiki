@@ -14,7 +14,8 @@ If the application doesn't launch
 * make sure Java and uPMT are up to date.
 * try opening the .jar file by right clicking on it.
 
-If Java is not up to date, on Windows (from Katrin Heimann)
+If you cannot set Java up to date, on Windows (from Katrin Heimann)
+
 * Go to the JRE download page from https://www.oracle.com/technetwork/java/javase/downloads/index.html
 * Go to your System Preferences -> Java -> Java -> View... -> System and copy the Path field
 * Suppress "/bin/java" at the end of it
