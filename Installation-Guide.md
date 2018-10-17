@@ -20,7 +20,7 @@ If you cannot set Java up to date, on Windows (from Katrin Heimann)
 * Go to your System Preferences -> Java -> Java -> View... -> System and copy the Path field
 * Suppress "/bin/java" at the end of it
 * Run the command "export JAVA_HOME=the.path" in the terminal
-* Run java -version again, it should now say Java Version "1.8"
+* You can run "java -version" to check if the path is ok
 * Run uPMT from Terminal with "java -jar uPMT.jar" from the right path
 
 Question? Send a mail to yannick.prie@univ-nantes.fr and mehdi.haddad@etu.univ-nantes.fr
