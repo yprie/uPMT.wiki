@@ -14,7 +14,7 @@ At launch, choose either an existing example or a New project. You can also choo
 
 A description is composed of a hierarchical sequence of "moments" (center panel).
 Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
-A moment is further described by categories taken from the schema (left pane), in which you can add some properties value. For example, one category could be "Bodyfeeling", and have a property called "temperature" which could take "hot" or "cold" as values. Descriptemes are used to justify both the moments and their properties values. 
+A moment is further described by categories taken from the schema (left pane), in which you can add some properties value. For example, one category could be "Body feeling", and have a property called "temperature" which could take "hot" or "cold" as values. Descriptemes (ie. text excerpts) are used to justify both the moments and their properties values. 
 
 ### How to model an experience described in a transcription?
 
