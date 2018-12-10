@@ -1,5 +1,7 @@
 Welcome and thank you for using uPMT !
 
+_Do not hesitate to contact us if anything in this doc needs improvement._
+
 ## Installing and launching uPMT  
 
 See the [Installation guide](https://github.com/coco35700/uPMT/wiki/Installation-Guide).
@@ -32,9 +34,9 @@ A moment is further described by categories taken from the schema (left pane), i
 
 * to delete a category within a moment, simply select it and press Suppr key.
 
-* to add a descripteme (transcription excerpt) to a moment: click on the quotation mark icon on the upper left of the moment, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt.  
+* to add a descripteme (transcription excerpt) to a moment: click on the quotation mark icon on the upper left of the moment, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt(s).  
 
-* to add a descripteme (transcription excerpt) to a property: click on the quotation mark icon on the left of the property, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt.
+* to add a descripteme (transcription excerpt) to a property: click on the quotation mark icon on the left of the property, select the excerpt, and validate. The quotation mark is now black, and you can hover on it to see the excerpt(s).
 
 * to change the color of a moment: use the menu (...) on the upper right of the moment.
 
@@ -48,7 +50,9 @@ A moment is further described by categories taken from the schema (left pane), i
 
 Add or modify Folders, Categories, and Properties in the left pane.
 
-You can add a color to a category (this will color its name when used to describe a moment)
+You can add a color to a category (this will color its name when used to describe a moment).
+
+You can move a category or a folder from one folder to another.
 
 All the interviews (e.g. descriptions) in a project will use the same schema, allowing for comparison between them. 
 
