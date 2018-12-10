@@ -2,6 +2,8 @@ Welcome and thank you for using uPMT !
 
 _Do not hesitate to contact us if anything in this doc needs improvement._
 
+_Please use https://github.com/yprie/uPMT/issues to report bugs and ask for features._ 
+
 ## Installing and launching uPMT  
 
 See the [Installation guide](https://github.com/coco35700/uPMT/wiki/Installation-Guide).
