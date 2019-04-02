@@ -23,4 +23,4 @@ If you cannot set Java up to date, on Windows (from Katrin Heimann)
 * You can run "java -version" to check if the path is ok
 * Run uPMT from Terminal with "java -jar uPMT.jar" from the right path
 
-Question? Send a mail to yannick.prie@univ-nantes.fr and mehdi.haddad@etu.univ-nantes.fr
+Question? Send a mail to yannick.prie@univ-nantes.fr 
