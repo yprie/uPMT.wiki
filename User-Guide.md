@@ -10,13 +10,13 @@ See the [Installation guide](https://github.com/coco35700/uPMT/wiki/Installation
 
 ## Using uPMT
 
-At launch, choose either an existing example or a New project. You can also choose to open the Example given to show what kind of work you would be able to do.
+At launch, choose either an existing recent project or a New project. You can also choose to open the Example given to show what kind of work you would be able to do.
 
 ### What is a description of an experience?
 
 A description is composed of a hierarchical sequence of "moments" (center panel).
 Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
-A moment is further described by categories taken from the schema (left pane), in which you can add some properties value. For example, one category could be "Body feeling", and have a property called "temperature" which could take "hot" or "cold" as values. Descriptemes (ie. text excerpts) are used to justify both the moments and their properties values. 
+A moment is further described by categories taken from the schema (left pane), in which you can add values to the category's properties . For example, one category could be "Bodily feeling", and have a property called "temperature" which could take "hot" or "cold" as values. Descriptemes (ie. text excerpts) are used to justify both the moments and their properties' values. You can use several descriptemes for the same moment or the same property. 
 
 ### How to model an experience described in a transcription?
 
@@ -42,11 +42,11 @@ A moment is further described by categories taken from the schema (left pane), i
 
 * to change the color of a moment: use the menu (...) on the upper right of the moment.
 
-* to undo/redo any action : type Z/Y or select one of the options of the "Edit" menu.
+* to undo/redo any action : type Ctrl+Z/Y if you're working on a Windows platform, and Cmd+Z/Y if it's Mac OS or select one of the options of the "Edit" menu.
 
-* to analyse element occurrence frequency: select the "Tools" menu and select one of the stats option.
+* to analyse an element's occurrence frequency: select the "Tools" menu and select one of the stats options.
 
-* to save the project: use S of select "Save the project" option in the "File" menu.
+* to save the project: use the keyboard shortcut Ctrl+S ( if Windows) or Cmd+S (if Mac OS). You can also select "Save project" option in the "File" menu. If you need to save a project into an other directory, you can select "Save project as" option in the same menu. 
 
 ### How to create a schema adapted to your description needs?
 
@@ -58,4 +58,4 @@ You can move a category or a folder from one folder to another.
 
 All the interviews (e.g. descriptions) in a project will use the same schema, allowing for comparison between them. 
 
-*Question?* Send a mail to yannick.prie@univ-nantes.fr and mehdi.haddad@etu.univ-nantes.fr
+*Question?* Send a mail to yannick.prie@univ-nantes.fr and gwenaelle.gouriten@etu.univ-nantes.fr
