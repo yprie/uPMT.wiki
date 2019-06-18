@@ -64,4 +64,4 @@ More information in the [Git official website](https://git-scm.com/).
 9. If you're ready to publicize your release, click ‘Publish' release. To work on the release later, click 'Save draft'.
 
 
-For more details, click on the following link : `https://help.github.com/en/articles/creating-releases`
+For more details, click on the following link : https://help.github.com/en/articles/creating-releases
