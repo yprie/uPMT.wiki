@@ -43,3 +43,25 @@ More information in the [Git official website](https://git-scm.com/).
 * How to use Gson in Eclipse: [here](http://www.vogella.com/tutorials/JavaLibrary-Gson/article.html).
 * Git for doc or source code: [here](https://github.com/google/gson).
 
+# How to create a release of uPMT 
+
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click ‘Releases' .
+
+3. Click 'Draft a new release'.
+
+4. Type a version number for your release accordingly to the previous versions. 
+
+5. Use the drop-down menu, and select the branch that contains the project you want to release.
+
+6. Type a title and description for your release.
+
+7. Optionally, to include binary files such as compiled programs in your release, drag and drop or select files manually in the binaries box.
+
+8. If the release is unstable, to notify users that the release is not ready for production, select 'This is a pre-release'.
+
+9. If you're ready to publicize your release, click ‘Publish' release. To work on the release later, click 'Save draft'.
+
+
+For more details, click on the following link : `https://help.github.com/en/articles/creating-releases`
