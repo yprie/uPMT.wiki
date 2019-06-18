@@ -50,7 +50,7 @@ A moment is further described by categories taken from the schema (left pane), i
 
 * to analyse an element's occurrence frequency: select the "Tools" menu and select one of the stats options.
 
-*to compare moments between different interviews of the same project, select the "Tools" menu and select "Comparison between moments of interviews"
+* to compare moments between different interviews of the same project, select the "Tools" menu and select "Comparison between moments of interviews"
 
 * to save the project: use the keyboard shortcut Ctrl+S ( if Windows) or Cmd+S (if Mac OS). You can also select "Save project" option in the "File" menu. If you need to save a project into another directory, you can select "Save project as" option in the same menu.
 
