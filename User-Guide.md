@@ -10,7 +10,11 @@ See the [Installation guide](https://github.com/coco35700/uPMT/wiki/Installation
 
 ## Using uPMT
 
-At launch, choose either an existing recent project or a New project. You can also choose to open the Example given to show what kind of work you would be able to do.
+At launch, you can choose:
+* to “Open a selected project” after you selected a project from the list of recent projects;
+* to “Open a project from a file” by selecting a file with the .upmt extension;
+* or to “Create a new Project”.
+
 
 ### What is a description of an experience?
 
@@ -30,9 +34,9 @@ A moment is further described by categories taken from the schema (left pane), i
 
 * to move a moment, grab it by the upper part and drop where indicated. All its sub-moments will be moved accordingly. 
 
-* to name a moment, double click on the text in the upper part
+* to name a moment, double click on the text in the upper part, and type the name of the moment. If you type the “space” character a list of all moments’ names will appear, from which you can choose. If you type a few characters the proposed names will contain those.
 
-* to further describe a moment: drag and drop a category from the left pane into it, and give values to its properties if needed. 
+* to further describe a moment: drag and drop a category from the left pane into it, and give values to its properties if needed. Using the “space” character will trigger a list with all the values for that properties. Typing a few characters will display a reduced list. 
 
 * to delete a category within a moment, simply select it and press Suppr key.
 
@@ -46,7 +50,9 @@ A moment is further described by categories taken from the schema (left pane), i
 
 * to analyse an element's occurrence frequency: select the "Tools" menu and select one of the stats options.
 
-* to save the project: use the keyboard shortcut Ctrl+S ( if Windows) or Cmd+S (if Mac OS). You can also select "Save project" option in the "File" menu. If you need to save a project into an other directory, you can select "Save project as" option in the same menu. 
+*to compare moments between different interviews of the same project, select the "Tools" menu and select "Comparison between moments of interviews"
+
+* to save the project: use the keyboard shortcut Ctrl+S ( if Windows) or Cmd+S (if Mac OS). You can also select "Save project" option in the "File" menu. If you need to save a project into another directory, you can select "Save project as" option in the same menu.
 
 ### How to create a schema adapted to your description needs?
 
@@ -57,5 +63,9 @@ You can add a color to a category (this will color its name when used to describ
 You can move a category or a folder from one folder to another.
 
 All the interviews (e.g. descriptions) in a project will use the same schema, allowing for comparison between them. 
+
+### How to change the current project?
+
+You can open a recent project, or open an existing project by selecting either the "Open recent project" or the "Open project from file" option in the "File" menu.
 
 *Question?* Send a mail to yannick.prie@univ-nantes.fr and gwenaelle.gouriten@etu.univ-nantes.fr
