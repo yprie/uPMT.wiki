@@ -1,26 +1,22 @@
-Here is the guide for installation of µPMT.
+Here is the guide for the installation of µPMT.
+# Download the app
+Download latest release of µPMT : https://github.com/Thykof/uPMT/releases.
+Unzip the zip file in the folder of your choice.
+Unzip `uPMT.zip`.
+Navigate into the `bin` folder.
+## Windows
+Run the `uPMT.bat` file,
+## Linux
+Run the `uPMT` file.
+## Mac
+Run the `uPMT` file.
+You will need to authorize the application:
+ - authorize the execution of java
+ - authorize the keyboard input
+ - authorize read and write on disk
 
-# Windows/Linux/Mac
-
-* Make sure to have  [Java](https://www.java.com) installed.
-* Download latest release of µPMT [here](https://github.com/coco35700/uPMT/releases).
-* Unzip uPMT.zip in the folder of your choice.
-* Launch the .jar file and that's it.
-
-**Troubleshouting:** 
-
+## Troubleshooting
 If the application doesn't launch
+make sure uPMT is up to date.
+Question? Send a mail to yannick.prie@univ-nantes.fr
 
-* make sure Java and uPMT are up to date.
-* try opening the .jar file by right clicking on it.
-
-If you cannot set Java up to date, on Windows (from Katrin Heimann)
-
-* Go to the JRE download page from https://www.oracle.com/technetwork/java/javase/downloads/index.html
-* Go to your System Preferences -> Java -> Java -> View... -> System and copy the Path field
-* Suppress "/bin/java" at the end of it
-* Run the command "export JAVA_HOME=the.path" in the terminal
-* You can run "java -version" to check if the path is ok
-* Run uPMT from Terminal with "java -jar uPMT.jar" from the right path
-
-Question? Send a mail to yannick.prie@univ-nantes.fr 
