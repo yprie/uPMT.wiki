@@ -9,7 +9,14 @@ _Please use https://github.com/yprie/uPMT/issues to report bugs and ask for feat
 ​
 See the [Installation guide](https://github.com/yprie/uPMT/wiki/Installation-Guide).
 ​
-## Using uPMT
+
+## What is a description of an experience?
+​
+A description is composed of a hierarchical sequence of "moments" (center panel).
+Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
+A moment is further described by categories taken from the schema (left pane), in which you can add values to the category's properties. For example, one category could be "Bodily feeling", and have a property called "temperature" which could take "hot" or "cold" as values. Descriptemes (ie. text excerpts) are used to justify both the moments and their properties' values. You can use several descriptemes for the same moment, category, or the same property. Before describing an experience, you can highlight with different colors any part of the transcription.
+
+## Discovering uPMT
 ​
 At launch, you can choose:
 * to **"Open a selected project”** after you selected a project from the list of recent projects. An example project is available to help you discover the software.
@@ -17,12 +24,22 @@ At launch, you can choose:
 * or to **“Create a new Project”**. When creating a new project you can select an example hierarchy with existing categories and properties.
 ​
 Once you've worked on a project (made a save), this one will be opened automatically at the next software launch.
-​
-### What is a description of an experience?
-​
-A description is composed of a hierarchical sequence of "moments" (center panel).
-Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
-A moment is further described by categories taken from the schema (left pane), in which you can add values to the category's properties. For example, one category could be "Bodily feeling", and have a property called "temperature" which could take "hot" or "cold" as values. Descriptemes (ie. text excerpts) are used to justify both the moments and their properties' values. You can use several descriptemes for the same moment, category, or the same property. Before describing an experience, you can highlight with different colors any part of the transcription.
+
+
+uPMT is divided in differents sections that you can see on the next picture.
+
+![uPMT software sections](./img/User-Guide/uPMT_sections.png)
+
+*   **1 : Schema Tree** : This section contains the information required to model the interviews. It includes categories and properties. They can be organized like files in folders. This elements are then used to describe moments in a synchronous way by drag and dropping.
+
+*   **2 : Interviews panel** : In this section you can find a list of interviews. Theses interviews belong to the project. You can, from there create or switch between interviews.
+    
+*   **3 : Template moment bar** : This bar allows you to drag available moments in the modelisation space (section 4). For the moment, only a new and empty moment is available.
+
+*   **4 : Modelisation space** : The modeling of the selected interview appears here. A huge majority of the elements contained in this section can be moved/reordered by drag and dropping. See further in this guide for more details.
+
+* **5 : Interview text area** : Find here the selected interview's text. Some annoting tools are available. You can use them to highlight the text's important parts. 4 colors can be used. You will also find details about the descriptemes that are used in the modeling (underscored characters). From this section, you can drag and drop selected excerpts to use them as descriptemes in the modelisation space (section 4).
+
 ​
 ### How to model an experience described in a transcription?
 ​
@@ -61,7 +78,7 @@ Two empty moments should also be now available in the modelisation space (center
 * **exporting the project in CSV format**: click on the "File" tab and select "Export the project".
 ​
 ### How to create a schema adapted to your description needs?
-​
+
 * Add or modify Folders, Categories, and Properties in the left pane.
 ​
 * You can move a category or a folder from one folder to another.
