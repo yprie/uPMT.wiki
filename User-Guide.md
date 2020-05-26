@@ -26,7 +26,7 @@ At launch, you can choose:
 Once you've worked on a project (made a save), this one will be opened automatically at the next software launch.
 
 
-uPMT is divided in differents sections that you can see on the next picture.
+As you should now see, uPMT is divided in differents sections.
 
 ![uPMT software sections](./img/User-Guide/uPMT_sections.png)
 
