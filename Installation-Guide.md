@@ -2,7 +2,7 @@ Here is the guide for the installation of µPMT.
 
 # Download the app
 
-1. Download latest release of µPMT : https://github.com/Thykof/uPMT/releases.
+1. Download latest release of µPMT : https://github.com/yprie/uPMT/releases.
 2. Unzip the zip file in the folder of your choice. Go into the unzipped folder.
 3. Unzip `uPMT.zip`. Go into the unzipped folder.
 4. Navigate into the `image/bin` folder.
