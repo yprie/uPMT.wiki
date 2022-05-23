@@ -63,6 +63,8 @@ Two empty moments should also be now available in the modelisation space (center
     * An excerpt selected with the selection tool from the transcription in the right pane.
     * An existing category from the left pane.
 
+* **to merge two moment**, you can drag and drop one moment in an other. All descriptems of the dragged moment will be added into the second moment. Categories will also be added if they are not in the second moment. If they are in it, they will be replaced. 
+
 * **to create a moment type**, you have two possibilities based on drag and drop. The drop areas are on the Schema Tree or on the Toolbox panel. You can create a new moment type by dragging and dropping a moment from the modelisation space to one of these two specifics areas. 
 
     * A moment type is based on a moment. It contains the same categories and the same properties of the original moment without any values. You can use this moment type in the differents interviews of your project.
