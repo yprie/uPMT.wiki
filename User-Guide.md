@@ -30,11 +30,11 @@ As you should now see, uPMT is divided in differents sections.
 
 ![uPMT software sections](./img/User-Guide/uPMT_sections.png)
 
-*   **1 : Schema Tree** : This section contains the information required to model the interviews. It includes categories and properties. They can be organized like files in folders. This elements are then used to describe moments in a synchronous way by drag and dropping.
+*   **1 : Schema Tree** : This section contains the information required to modelize the interviews. It includes categories and properties. They can be organized like files in folders. These elements are used to describe moments in a synchronous way by drag and dropping. You can also drag a moment from the modelisation to create a moment type, it will also appears in the Toolbox panel (section 3).
 
 *   **2 : Interviews panel** : In this section you can find a list of interviews. Theses interviews belong to the project. You can, from there create or switch between interviews.
     
-*   **3 : Template moment bar** : This bar allows you to drag available moments in the modelisation space (section 4). For the moment, only a new and empty moment is available.
+*   **3 : Toolbox panel** : From this panel, you can create a new moment by dragging "New Moment" in the modelisation space (section 4). Moreover, you can drag moments from the modelisation space to this panel to create a moment type. 
 
 *   **4 : Modelisation space** : The modeling of the selected interview appears here. A huge majority of the elements contained in this section can be moved/reordered by drag and dropping. See further in this guide for more details.
 
@@ -62,7 +62,11 @@ Two empty moments should also be now available in the modelisation space (center
     * The "New Moment" in the upper pane. This will create an empty moment.
     * An excerpt selected with the selection tool from the transcription in the right pane.
     * An existing category from the left pane.
-​
+
+* **to create a moment type**, you have two possibilities based on drag and drop. The drop areas are on the Schema Tree or on the Toolbox panel. You can create a new moment type by dragging and dropping a moment from the modelisation space to one of these two specifics areas. 
+
+    * A moment type is based on a moment. It contains the same categories and the same properties of the original moment without any values. You can use this moment type in the differents interviews of your project.
+
 * **to reorder moments**, you can drag and drop any moment in any other available position. That is to say, next to or under an existing moment. Make sure you grab the moment from his title to avoid grabbing an element contained inside it.
 ​
 * **to delete a moment or category**: click on the element's three-dot icon and then click on "remove".
