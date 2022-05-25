@@ -100,6 +100,10 @@ Two empty moments should also be now available in the modelisation space (center
 ### How to change the current project?
 ​
 You can open a recent project, or open an existing project by selecting either the "Open recent project" or the "Open project from file" option in the "File" menu.
+
+### Known issues
+
+On the french version of Mac, the shortcut displayed to undo is cmd+W but you must do cmd+Z as usual.
 ​
 ### Is uPMT available in other languages?
 ​
