@@ -85,9 +85,9 @@ Two empty moments should also be now available in the modelisation space (center
 ​
 ### How to create a schema adapted to your description needs?
 
-* Add or modify Folders, Categories, and Properties in the left pane.
+* Add or modify Folders, Moment types, Categories, and Properties in the left pane.
 ​
-* You can move a category or a folder from one folder to another.
+* You can move a category, a moment type or a folder from one folder to another.
 ​
 * You can reorganize the left pane elements as you wish by dragging and dropping them elsewhere. To automatically scroll while dragging and dropping make sure to place the cursor in the spaces above or underneath the tree structure.
 ​
