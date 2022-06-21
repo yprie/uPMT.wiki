@@ -34,7 +34,7 @@ As you should now see, uPMT is divided in differents sections.
 
 *   **2 : Interviews panel** : In this section you can find a list of interviews. Theses interviews belong to the project. You can, from there create or switch between interviews.
     
-*   **3 : Toolbox panel** : From this panel, you can create a new moment by dragging "New Moment" in the modelisation space (section 4). Moreover, you can drag moments from the modelisation space to this panel to create a moment type. 
+*   **3 : Toolbox panel** : From this panel, you can create a new moment by dragging "New Moment" in the modelisation space (section 4). Moreover, you can drag moments from the modelisation space to this panel to create moment types. 
 
 *   **4 : Modelisation space** : The modeling of the selected interview appears here. A huge majority of the elements contained in this section can be moved/reordered by drag and dropping. See further in this guide for more details.
 
