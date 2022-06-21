@@ -18,11 +18,13 @@ Run the `uPMT` file:
  - run `./uPMT`
 
 ## Mac
-Run the `uPMT` file.
-You will need to authorize the application:
- - authorize the execution of java
- - authorize the keyboard input
- - authorize read and write on disk
+Run the `uPMT` file in the bin directory (right-click, open with Terminal, then confirm).
+When prompted that it is impossible to open "java", click Cancel
+Go to System preferences > Security and confidentiality > General, and allow the use of java
+Run a second time the `uPMT` file in the bin directory (right-click, open with Terminal, open).
+uPMT should launch! 
+
+You will need to do do the same procedure each time you install a new version.
 
 # Troubleshooting
 If the application doesn't launch
